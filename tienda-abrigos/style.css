@@ -1,0 +1,100 @@
+/* Fondo general */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(to bottom, #2e2e2e, #1f1f1f);
+  color: #f0f0f0;
+}
+
+/* Encabezado */
+header {
+  background: #3b2f2f;
+  color: #f7e7ce;
+  padding: 25px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* Barra de navegación */
+nav {
+  background: #5a3b28;
+  padding: 12px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+}
+
+nav a {
+  color: #f7e7ce;
+  margin: 0 18px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 17px;
+  transition: color 200ms ease, text-shadow 200ms ease;
+}
+
+nav a:hover {
+  color: #ffe1a8;
+  text-shadow: 0 0 8px rgba(255,215,160,0.7);
+}
+
+/* Secciones */
+.intro, .productos {
+  padding: 25px;
+  text-align: center;
+}
+
+/* Contenedor de productos */
+.productos {
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* Tarjeta de producto */
+.producto {
+  background: #3e3e3e;
+  width: 270px;
+  padding: 18px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.4);
+  transition: transform 200ms ease, box-shadow 200ms ease;
+  border: 1px solid rgba(255,255,255,0.07);
+}
+
+.producto:hover {
+  transform: translateY(-6px) scale(1.03);
+  box-shadow: 0 14px 28px rgba(0,0,0,0.5);
+}
+
+/* Imágenes */
+.producto img {
+  width: 100%;
+  border-radius: 12px;
+  border: 2px solid rgba(255,255,255,0.1);
+}
+
+/* Título del producto */
+.producto h3 {
+  color: #ffe1a8;
+  margin-top: 12px;
+  font-size: 20px;
+}
+
+/* Descripción */
+.producto p {
+  color: #e4d7c5;
+  font-size: 15px;
+  margin: 10px 0;
+}
+
+/* Precio */
+.precio {
+  display: block;
+  margin-top: 12px;
+  font-size: 22px;
+  color: #ffcc7a;
+  font-weight: bold;
+  text-shadow: 0 0 4px rgba(255,200,120,0.7);
+}
